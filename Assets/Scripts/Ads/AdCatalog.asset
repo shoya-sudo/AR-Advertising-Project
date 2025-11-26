@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: AdCatalog
+  m_EditorClassIdentifier: Assembly-CSharp:Ads:AdCatalog
+  items:
+  - adId: 01
+    title: "\u5473\u564C\u30E9\u30FC\u30E1\u30F3"
+    category: 0
+    location:
+      latitude: 0
+      longitude: 0
+      radiusMeters: 0
+      addressNote: 
+    businessHours: []
+    description: "\u80CC\u8102\u91A4\u6CB9\u306E\u6FC3\u539A\u30B9\u30FC\u30D7\u3002\u5B66\u5272\u3042\u308A\u307E\u3059\uFF01"
+    url: 
+    imageUrl: 
+    validFromUtcIso: 
+    validToUtcIso: 

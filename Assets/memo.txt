@@ -1,0 +1,2 @@
+
+Development Buildだとなぜかアプリが強制終了する

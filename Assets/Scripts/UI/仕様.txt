@@ -1,0 +1,13 @@
+1. World Space Canvas の作成
+	•	Create → UI → Canvas
+	•	Render Mode: World Space
+	•	Pixel Perfect: Off（推奨）
+	•	Width/Height：1280×720 など（任意）
+	•	Scale：ワールドメートルへ合わせるため、0.001 〜 0.002 あたり（1m前後の看板サイズになるよう微調整）
+	•	Canvas に Canvas Scaler を追加
+	•	UI Scale Mode: Scale With Screen Size
+	•	Reference Resolution: 1280×720 など
+	•	Canvas に GraphicRaycaster（標準で付与）を残す
+	•	EventSystem はシーンに1つだけ。NRInputModule を使う：
+	•	既存の StandaloneInputModule を 削除
+	•	代わりに NRInputModule を追加（これが UI への Pointer/Click を橋渡し）

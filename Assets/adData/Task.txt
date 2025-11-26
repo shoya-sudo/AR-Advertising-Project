@@ -1,0 +1,61 @@
+「AssetフォルダにPNGを保存しただけでは、imageTexture に自動では入りません」。
+ただし、正しい設定をすれば表示できます。以下に詳しく解説します。
+
+⸻
+
+✅ PNG画像を imageTexture に使う手順（Inspectorで設定）
+
+① PNG画像を Assets/ フォルダ内にドラッグ＆ドロップ
+
+例：Assets/Images/myAd.png
+
+⸻
+
+② インスペクタでTextureの設定を確認
+	1.	myAd.png を選択
+	2.	Inspector の「Texture Type」が Default になっているか確認
+	3.	「sRGB（Color Texture）」がチェックされている（通常オンでOK）
+	4.	Read/Write Enabled をオン（※スクリプトからアクセスする場合に必要）
+	5.	「Apply」を押す
+
+⸻
+
+③ スクリプトをアタッチした GameObject を選択
+	1.	SmoothFollowImage スクリプトがついた GameObject を選択
+	2.	Image Texture に myAd.png を ドラッグ＆ドロップして設定
+
+⸻
+
+✅ 注意点
+	•	imageTexture は Texture2D 型です。Sprite型ではありません。
+	•	PNG画像の Texture Type を「Sprite (2D and UI)」にすると Texture2D として読み込めなくなることがあります。
+	•	→ 「Default」にするのが安全です。
+	•	また、画像が黒くなる・表示されない場合は以下も確認してください：
+	•	Quad がカメラの後ろに配置されていないか？
+	•	照明なしでも見えるように「Unlit/Texture」シェーダを使っているか？
+
+⸻
+
+✅ ヒント：コード内で画像を読み込むことも可能
+
+スクリプト側で Resources フォルダを使って読み込むこともできます：
+
+imageTexture = Resources.Load<Texture2D>("Images/myAd");
+
+この場合：
+	•	Assets/Resources/Images/myAd.png に画像を置く必要があります。
+	•	拡張子 .png は不要です（"myAd" とだけ書く）
+
+⸻
+
+🔚 まとめ
+
+やりたいこと	必要な設定
+インスペクタで画像をセットしたい	Texture Type を Default にして Texture2D として設定
+スクリプトで画像を読み込みたい	Resources.Load<Texture2D>() を使用し、画像を Resources/ 配下に置く
+
+
+⸻
+
+どちらの方法でも設定すれば Quad に画像が表示されるようになります。
+もし表示されない場合は、使用しているシェーダやカメラの視野なども見直しましょう。必要であればスクリーンショットなどを送っていただければ、さらに詳しく見られます。

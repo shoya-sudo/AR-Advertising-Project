@@ -1,0 +1,179 @@
+############################
+# Unity / General
+############################
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Asset meta data should only be ignored when the corresponding asset is also ignored
+!/[Aa]ssets/**/*.meta
+
+# Crash Reports
+sysinfo.txt
+
+# Cache
+[Ss]ysinfo/
+Artifacts/
+
+############################
+# IDE / Editor
+############################
+
+# Visual Studio
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# JetBrains Rider / IntelliJ / Android Studio
+.idea/
+*.sln.iml
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# VS Code
+.vscode/
+
+############################
+# OS / Tools
+############################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+############################
+# Unity Asset Store / Packages
+############################
+
+# Asset Store tools
+[Aa]ssets/AssetStoreTools*
+
+# Unity auto-generated assets
+/[Aa]ssets/StreamingAssets/aa.meta
+/[Aa]ssets/StreamingAssets/aa/*
+/[Aa]ssets/AddressableAssetsData/*
+
+# Packages cache
+/[Pp]ackages/*-lock.json
+
+############################
+# Logs / Profiles / Records
+############################
+
+*.log
+*.trace
+*.stacktrace
+*.unitypackage
+
+############################
+# Build Artifacts
+############################
+
+# Generic build folders
+[Bb]uild/
+[Bb]uilds/
+[Bb]in/
+[Oo]ut/
+
+# Android
+*.apk
+*.aab
+
+# iOS
+/[Bb]uilds/iOS/
+*/DerivedData/
+*.xcworkspace
+*.xcodeproj
+*.xcuserstate
+
+# WebGL
+/[Bb]uilds/WebGL/
+
+############################
+# Local Config / Cache
+############################
+
+# Unity Collaborate / Plastic SCM / Cache
+/[Uu]ser[Ss]ettings/
+.cvs/
+.cache/
+*.orig
+
+# Local test data
+/[Tt]ests/**/[Rr]esults*/
+
+############################
+# Security / Secrets（←AR_ads側で追加されていた要素も統合）
+############################
+
+# 環境変数・設定類
+*.env
+.env.*
+*.local
+
+# 鍵・証明書・署名関連
+*.key
+*.keystore
+*.jks
+*.p12
+*.pem
+*.cer
+*.crt
+
+# keystore, keystore backup
+*.keystore.old
+*.keystore.bak
+
+############################
+# Project Specific Secrets
+############################
+
+/[Aa]ssets/Scripts/ApiKeys.cs
+
+
+############################
+# その他プロジェクト固有で入れておくと安心なもの
+############################
+
+# テンポラリなエクスポート・検証用フォルダ
+/[Ee]xport/
+/[Ww]ip/
+
+# ローカルだけで使うスクリプトやメモ
+local_*.sh
+local_*.bat
+*.local.notes
+
+############################
+# Large Binary Assets (Project Specific)
+############################
+
+Assets/3D_Object/textured_mesh_obj/mesh.obj
+Assets/NotoSansJP-VariableFont_wght SDF.asset
